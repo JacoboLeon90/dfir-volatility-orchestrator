@@ -1,0 +1,13 @@
+# Evidencia de memoria RAM (Archivos pesados)
+*.raw
+*.dmp
+*.img
+
+# Herramientas de terceros clonadas
+volatility3/
+venv/
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
